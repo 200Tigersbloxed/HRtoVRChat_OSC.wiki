@@ -22,12 +22,19 @@ command, type `HRtoVRChat_OSC.exe ` following the launch argument(s) you want to
 
 While both HypeRate and Pulsoid were affected by their respective API changes, only Pulsoid's setup has changed. First, the old Pulsoid/API config value is **removed**. Now, there's two ways to migrate.
 
-**Method 1** - Official Sockets *(Not Recommended)*
+**Method 1** - Official Sockets
 
-If you can figure out how to get an `access_token` from Pulsoid, then set the `pulsoidkey` config value to that token, and set `hrtype` to `pulsoidsocket`.
-https://github.com/pulsoid-oss/pulsoid-api#read_heart_rate_via_websocket
+Please see [this wiki page](https://github.com/200Tigersbloxed/HRtoVRChat_OSC/wiki/Upgrading-from-Pulsoid-to-PulsoidSocket)
 
-**Method 2** - Third-Party Sockets
+**Method 2** - Third-Party Sockets *(Not Recommended)*
+
+> ___
+> ## ⚠️ PULSOID METHOD 2 WILL BE DEPRECATED SOON! ⚠️
+> 
+> Please look into upgrading to PulsoidSockets! The old method of using WidgetIds will be deprecated in a future release! There will be no support provided for users using Method 2!
+> 
+> https://github.com/200Tigersbloxed/HRtoVRChat_OSC/wiki/Upgrading-from-Pulsoid-to-PulsoidSocket
+> ___
 
 Set `hrtype` to `pulsoid` and set `pulsoidwidget` to your Pulsoid widgetId.
 
